@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureFile - {{ operation }} File</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef3ff;
+            text-align: center;
+            padding: 50px 15px;
+        }
+
+        .container {
+            background: white;
+            max-width: 500px;
+            margin: auto;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #00000020;
+        }
+
+        h1 {
+            color: #173765;
+        }
+
+        input {
+            margin: 20px 0;
+            padding: 12px;
+            width: 90%;
+        }
+
+        button {
+            background: #2456b8;
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        a {
+            display: block;
+            margin-top: 25px;
+            color: #2456b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>SecureFile</h1>
+
+    <h2>{{ operation }} Your File</h2>
+
+    <p>Select your file and enter your password.</p>
+
+    
+<form action="/process/{{ operation|lower }}"
+      method="POST"
+      enctype="multipart/form-data">
+
+    <input type="file"
+           name="file"
+           required>
+
+    <br>
+
+    <input type="password"
+           name="password"
+           placeholder="Enter password"
+           required>
+
+    <br>
+
+    <button type="submit">
+        {{ operation }} File
+    </button>
+
+</form>
+
+
+    <a href="/secure">← Back</a>
+
+</div>
+
+</body>
+</html>
