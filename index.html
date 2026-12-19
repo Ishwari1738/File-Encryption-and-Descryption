@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureFile - File Protection</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f7fc;
+            color: #1e293b;
+        }
+
+        nav {
+            background: #102a56;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            font-size: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 85px 20px;
+            background: linear-gradient(135deg, #102a56, #2563eb);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .buttons a {
+            display: inline-block;
+            padding: 14px 28px;
+            margin: 8px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .encrypt {
+            background: white;
+            color: #1d4ed8;
+        }
+
+        .decrypt {
+            border: 2px solid white;
+            color: white;
+        }
+
+        .features {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .features h2 {
+            margin-bottom: 35px;
+            font-size: 30px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            width: 260px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #00000010;
+        }
+
+        .card h3 {
+            color: #1d4ed8;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            line-height: 1.6;
+            color: #64748b;
+        }
+
+        footer {
+            text-align: center;
+            background: #102a56;
+            color: white;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>🔐 SecureFile</h2>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Protect Your Files with SecureFile</h1>
+
+        <p>
+            Secure your sensitive data using
+            powerful file encryption and decryption.
+        </p>
+
+        <div class="buttons">
+            <a href="/secure" class="encrypt">
+                Get Started
+            </a>
+
+            <a href="#about" class="decrypt">
+                Learn More
+            </a>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+
+        <h2>Our Main Features</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🔒 File Encryption</h3>
+                <p>
+                    Convert your original files into
+                    encrypted files to protect sensitive data.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🔓 File Decryption</h3>
+                <p>
+                    Restore encrypted files using
+                    the correct encryption key.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🛡️ Data Protection</h3>
+                <p>
+                    Protect important information
+                    from unauthorized access.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="features" id="about">
+        <h2>About SecureFile</h2>
+
+        <p>
+            SecureFile is a web-based application designed
+            to protect sensitive files through encryption
+            and decryption techniques.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 SecureFile | File Protection System</p>
+    </footer>
+
+</body>
+</html>
